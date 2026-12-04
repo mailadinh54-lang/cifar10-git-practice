@@ -3,3 +3,6 @@ data/
 .ipynb_checkpoints/
 __pycache__/
 experiment_results.json
+
+# Keep the selected small trained model for reproducible inference.
+!resnet_results/best_resnet9.pt
