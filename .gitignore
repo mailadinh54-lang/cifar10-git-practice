@@ -6,3 +6,6 @@ experiment_results.json
 
 # Keep the selected small trained model for reproducible inference.
 !resnet_results/best_resnet9.pt
+
+# Course requires retaining the weights paired with the recorded correct example.
+!cifar_net.pt

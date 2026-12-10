@@ -6,7 +6,18 @@
 - 姓名：陈仕涛
 - 学号：32405200023
 
-## 推荐打开：ResNet-9 改进版
+## 课程作业提交与验收
+
+- 作业1与作业2共用本公开仓库，身份信息见上方。
+- 作业指定入口：`cifar10_tutorial.ipynb`，包含实际执行的两轮训练、测试和课堂记录输出。
+- `课堂记录单.md`：课件 B 要求的一页课堂记录，包含输入/标签/输出形状、首批梯度与权重变化、两处损失、测试结果、正确样本和错例。
+- `cifar_net.pt`：与本次课堂记录相对应的原教程模型权重。
+- `course_run.json`：本次 Notebook 实际生成的课堂测量数据。
+- `cifar10_resnet.ipynb`：额外的 ResNet-9 改进实验（91.39%），保留作为扩展成果。
+
+作业2压缩包只包含项目代码、带输出的 Notebook、记录和模型权重；不包含 CIFAR-10 数据集压缩包、解压目录、Git 历史或 Python 环境。首次运行时，教程会将数据集下载到 `data/`。
+
+## 扩展实验：ResNet-9 改进版
 
 打开 `cifar10_resnet.ipynb`，选择 **CIFAR-10 (Python 3.8, ready)** 内核。默认读取已经完成训练的模型和真实结果，运行全部单元格不会重新训练。将 `RUN_TRAINING` 改为 `True` 可以重训。
 
@@ -25,7 +36,7 @@
 - `resnet_results/history.json`、`results.json`：每轮训练指标和最终结果。
 - `resnet_results/split_indices.npz`：固定随机种子下的训练/验证索引。
 - `cifar10_baseline.ipynb`：之前已提交的原教程基线（55.53%）。
-- `cifar10_tutorial.ipynb`：原教程文件，已修复 `torch.accelerator` 版本兼容问题。
+- `cifar10_tutorial.ipynb`：课程指定提交文件，已修复版本兼容问题并补齐执行输出。
 
 ## 运行环境与复现
 

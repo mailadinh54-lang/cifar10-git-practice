@@ -1,0 +1,61 @@
+{
+  "input_shape": [
+    4,
+    3,
+    32,
+    32
+  ],
+  "label_shape": [
+    4
+  ],
+  "output_shape": [
+    4,
+    10
+  ],
+  "first_update": {
+    "max_gradient": 0.03465615212917328,
+    "weight_change_after_backward": 0.0,
+    "weight_change_after_step": 3.4652650356292725e-05
+  },
+  "loss_readings": [
+    {
+      "epoch": 1,
+      "batch": 2000,
+      "average_loss": 2.1426637172102927
+    },
+    {
+      "epoch": 2,
+      "batch": 12000,
+      "average_loss": 1.2791514994502067
+    }
+  ],
+  "test_correct": 5553,
+  "test_total": 10000,
+  "accuracy": 55.53,
+  "first_batch_true": [
+    "cat",
+    "ship",
+    "ship",
+    "plane"
+  ],
+  "first_batch_predictions": [
+    "cat",
+    "ship",
+    "ship",
+    "plane"
+  ],
+  "first_batch_correct": 4,
+  "correct_example": {
+    "test_index": 0,
+    "true_class": "cat",
+    "predicted_class": "cat"
+  },
+  "wrong_example": {
+    "test_index": 4,
+    "true_class": "frog",
+    "predicted_class": "bird"
+  },
+  "weights": "cifar_net.pt",
+  "weights_source": "trained locally for 2 epochs",
+  "seed": 42
+}
